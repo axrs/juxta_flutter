@@ -1,6 +1,7 @@
 name: juxta_flutter
 description: A lightweight Flutter library for expression-oriented widget composition.
 version: 1.0.0
+repository: https://github.com/axrs/juxta_flutter
 
 environment:
   sdk: ^3.0.0
