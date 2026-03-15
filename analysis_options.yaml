@@ -1,0 +1,93 @@
+include: package:flutter_lints/flutter.yaml
+
+formatter:
+  trailing_commas: preserve
+  page_width: 120
+
+linter:
+  rules:
+    always_declare_return_types: true
+    always_use_package_imports: true
+    avoid_empty_else: true
+    avoid_relative_lib_imports: true
+    avoid_void_async: true
+    cancel_subscriptions: true
+    eol_at_end_of_file: true
+    null_check_on_nullable_type_parameter: true
+    only_throw_errors: true
+    prefer_const_constructors: true
+    prefer_const_constructors_in_immutables: true
+    prefer_const_declarations: true
+    prefer_single_quotes: true
+    require_trailing_commas: true
+    sort_constructors_first: true
+    sort_pub_dependencies: true
+    sort_unnamed_constructors_first: true
+    throw_in_finally: true
+    unawaited_futures: true
+    unnecessary_await_in_return: true
+    unnecessary_null_checks: true
+
+
+dart_code_metrics:
+  extends:
+    - recommended
+  rules:
+    # Default rules enabled in DCM Recommended
+    # Included here as the free version of DCM does not support extends
+    - always-remove-listener
+    - avoid-assignments-as-conditions
+    - avoid-cascade-after-if-null
+    - avoid-casting-to-extension-type
+    - avoid-collection-methods-with-unrelated-types
+    - avoid-commented-out-code
+    - avoid-conditions-with-boolean-literals
+    - avoid-double-slash-imports
+    - avoid-duplicate-exports
+    - avoid-duplicate-mixins
+    - avoid-duplicate-test-assertions
+    - avoid-dynamic
+    - avoid-empty-spread
+    - avoid-explicit-pattern-field-name
+    - avoid-generics-shadowing
+    - avoid-incomplete-copy-with
+    - avoid-incorrect-image-opacity
+    - avoid-missed-calls
+    - avoid-missing-image-alt
+    - avoid-misused-set-literals
+    - avoid-nested-records
+    - avoid-nullable-tostring
+    - avoid-passing-async-when-sync-expected
+    - avoid-passing-self-as-argument
+    - avoid-redundant-async
+    - avoid-self-assignment
+    - avoid-self-compare
+    - avoid-throw-in-catch-block
+    - avoid-unnecessary-conditionals
+    - avoid-unnecessary-setstate
+    - avoid-unnecessary-stateful-widgets
+    - avoid-unnecessary-type-assertions
+    - avoid-unnecessary-type-casts
+    - avoid-unrelated-type-assertions
+    - avoid-unused-after-null-check
+    - avoid-unused-parameters
+    - check-for-equals-in-render-object-setters
+    - consistent-update-render-object
+    - list-all-equatable-fields
+    - no-empty-block
+    - no-equal-then-else
+    - prefer-correct-test-file-name
+    - prefer-iterable-of
+    - use-setstate-synchronously
+    - prefer-match-file-name: false
+    - prefer-single-widget-per-file: false
+    - unnecessary-trailing-comma: false
+    - avoid-non-null-assertion:
+        skip-checked-fields: true
+    - avoid-redundant-else: false
+    - avoid-shadowing:
+        ignored-names:
+          - context
+    - prefer-returning-shorthands: false # Requires dart 3.10+
+    - prefer-shorthands-with-enums: false # Requires dart 3.10+
+    - prefer-trailing-comma: false
